@@ -1,0 +1,19 @@
+# ─────────────────────────────────────────────────────────────────────────────
+#  Jay_Movie-Recommender — Python Dependencies
+#  Generated: 2026-12-21
+#  Python: 3.14+
+# ─────────────────────────────────────────────────────────────────────────────
+
+# Web UI framework — interactive Streamlit dashboard
+streamlit==1.68.0
+
+# Data processing — CSV loading and DataFrame manipulation
+pandas==3.1.2
+
+# Machine Learning — TF-IDF Vectorizer + Cosine Similarity
+scikit-learn==1.10.0
+
+# ─────────────────────────────────────────────────────────────────────────────
+# Install with:  python -m pip install -r requirements.txt
+# Run app with:  python -m streamlit run app.py
+# ─────────────────────────────────────────────────────────────────────────────
